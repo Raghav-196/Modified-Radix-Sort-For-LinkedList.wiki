@@ -7,12 +7,13 @@ Prerequisite: Radix Sort
 
 The radixsort is a non-comparative integer sorting algorithm that sorts data with integer keys by grouping keys by the individual digits which share the same significant position and value.
 
-The time complexity for radixsort is O((n + b) * log_b(maxx)) , where 
+    The time complexity for radixsort is O((n + b) * log_b(maxx)) , where 
     n = no. of elements 
     b = the base (or radix) representing numbers 
     maxx = the maximum value of elements in the dataset/list/array
 
-For best performance, we have 
+For best performance, we have
+ 
     T = (n + b) * log_b(maxx)
       = [log(maxx) / log(b)] * (n + b)
   
