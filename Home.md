@@ -17,8 +17,9 @@ For best performance, we have
     T = (n + b) * log_b(maxx)
       = [log(maxx) / log(b)] * (n + b)
   
-Derivating wrt b taking n and maxx as constant,`
-    dT/db = log(maxx) * {[b*log(b) - n - b] / [b * (log(b))^2]}`
+Derivating wrt b taking n and maxx as constant,
+
+    `dT/db = log(maxx) * {[b*log(b) - n - b] / [b * (log(b))^2]}`
 
     At critical point, dT/db = 0
     => b * (log(b)) - n - b = 0
