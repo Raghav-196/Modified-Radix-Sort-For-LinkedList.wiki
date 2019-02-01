@@ -25,4 +25,4 @@ For getting the point of minima, derivate wrt `b` taking `n` and `maxx` as const
     => b * (log(b)) - n - b = 0
     => b * (log(b) - 1) = n
 
-So the algorithm will take least time for radix = b.
+So the algorithm will take least time for radix = `b`.
